@@ -1,0 +1,149 @@
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=' OR '1'='1, Pattern=(?:')|(?:--)|(/\*(?:.|[\n\r])*?\*/)
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert('XSS')</script>, Pattern=(?:')|(?:--)|(/\*(?:.|[\n\r])*?\*/)
+[BLOCKED] IP=127.0.0.1, Payload=HelloFriend, Pattern=ML_DETECTED
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Pattern=(?:')|(?:--)|(/\*(?:.|[\n\r])*?\*/)
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Pattern=(?:')|(?:--)|(/\*(?:.|[\n\r])*?\*/)
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=....//....//....//etc/passwd, Pattern=(\./|\.\./)+
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=....//....//....//etc/passwd, Pattern=(\./|\.\./)+
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=javascript%3Aalert%28123%29, Pattern=ML Model Detected Threat
+[BLOCKED] IP=127.0.0.1, Payload=....//....//....//etc/passwd, Pattern=(\./|\.\./)+
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Pattern=(?:')|(?:--)|(/\*(?:.|[\n\r])*?\*/)
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=javascript%3Aalert%28123%29, Pattern=ML Model Detected Threat
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=<script>alert(1)</script>, Pattern=<script.*?>.*?</script>
+[BLOCKED] IP=127.0.0.1, Payload=<script>alert('xss')</script>, Pattern=(?:')|(?:--)|(/\*(?:.|[\n\r])*?\*/)
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Pattern=(?:')|(?:--)|(/\*(?:.|[\n\r])*?\*/)
+[BLOCKED] IP=127.0.0.1, Payload=https://ibomma7.com/, Pattern=ML Model Detected Threat
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=javascript%3Aalert%28123%29, Pattern=ML Model Detected Threat
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=javascript%3Aalert%28123%29, Pattern=ML Model Detected Threat
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Pattern=(?:')|(?:--)|(/\*(?:.|[\n\r])*?\*/)
+[BLOCKED] IP=127.0.0.1, Payload={}
+[BLOCKED] IP=127.0.0.1, Payload={}
+[BLOCKED] IP=127.0.0.1, Payload={}
+[BLOCKED] IP=127.0.0.1, Payload={}
+[BLOCKED] IP=127.0.0.1, Payload={}
+[BLOCKED] IP=127.0.0.1, Payload={}
+[BLOCKED] IP=127.0.0.1, Payload={}
+[BLOCKED] IP=127.0.0.1, Payload={}
+[BLOCKED] IP=127.0.0.1, Payload={}
+[BLOCKED] IP=127.0.0.1, Payload={}
+[BLOCKED] IP=127.0.0.1, Payload={}
+[BLOCKED] IP=127.0.0.1, Payload={}
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Reason=Blocked by Rule: Pattern 'alert\s*\(' matched.
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=....//....//....//etc/passwd, Reason=Blocked by Rule: Pattern 'etc\/passwd' matched.
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=javascript%3Aalert%28123%29, Reason=Blocked by ML Model
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=....//....//....//etc/passwd, Reason=Blocked by Rule: Pattern 'etc\/passwd' matched.
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=<script>alert(1)</script>, Reason=Blocked by Rule: Pattern '<script.*?>.*?</script>' matched.
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=javascript%3Aalert%28123%29, Reason=Blocked by ML Model
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=javascript%3Aalert%28123%29, Reason=Blocked by ML Model
+[BLOCKED] IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=javascript%3Aalert%28123%29, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T06:45:02.154542, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=javascript%3Aalert%28123%29, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T06:45:16.410418, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Reason=Blocked by Rule: Pattern 'alert\s*\(' matched.
+[BLOCKED] Time=2025-07-25T06:45:17.657131, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Reason=Blocked by Rule: Pattern 'alert\s*\(' matched.
+[BLOCKED] Time=2025-07-25T06:45:26.857093, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=<script>alert(1)</script>, Reason=Blocked by Rule: Pattern '<script.*?>.*?</script>' matched.
+[BLOCKED] Time=2025-07-25T06:55:37.819699, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=javascript%3Aalert%28123%29, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T06:56:24.419027, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=<script>alert(1)</script>, Reason=Blocked by Rule: Pattern '<script.*?>.*?</script>' matched.
+[BLOCKED] Time=2025-07-25T07:00:53.300118, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=<script>alert(1)</script>, Reason=Blocked by Rule: Pattern '<script.*?>.*?</script>' matched.
+[BLOCKED] Time=2025-07-25T07:22:56.153332, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T07:22:56.897567, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T07:23:12.923955, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:27:31.801460, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=....//....//....//etc/passwd, Reason=Blocked by Rule: Pattern 'etc\/passwd' matched.
+[BLOCKED] Time=2025-07-25T09:27:49.250456, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=javascript%3Aalert%28123%29, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T09:30:51.705519, IP=127.0.0.1, Payload=https://ibomma7.com/, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T09:31:29.292481, IP=127.0.0.1, Payload=https://ibomma7.com, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T09:31:48.096859, IP=127.0.0.1, Payload=https:ibomma7.com, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T09:32:26.524787, IP=127.0.0.1, Payload=https://rta.ibomma.foo/, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T09:32:55.810192, IP=127.0.0.1, Payload=https://www.youtube.com/, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T09:33:41.674610, IP=127.0.0.1, Payload=https://www.youtube.com/, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T09:33:53.527582, IP=127.0.0.1, Payload=https://www.youtube.com, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T09:34:08.231708, IP=127.0.0.1, Payload=https://www.youtube.com//, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T09:34:11.179278, IP=127.0.0.1, Payload=https://www.youtube.com//, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T09:38:41.673656, IP=127.0.0.1, Payload=https://www.youtube.com/watch?v=dQw4w9WgXcQ, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T09:39:53.437001, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Reason=Blocked by Rule: Pattern 'alert\s*\(' matched.
+[BLOCKED] Time=2025-07-25T09:42:13.708738, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:17.781991, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:18.481940, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:19.216106, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:19.981802, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:20.784281, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:21.582258, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:22.366389, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:23.125476, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:23.929871, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:24.747546, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:25.589362, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:26.413289, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:27.113800, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:27.781093, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:28.645915, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:29.327427, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:42:59.214180, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:43:27.455945, IP=127.0.0.1, Payload=, Reason=Blocked by ML Model
+[BLOCKED] Time=2025-07-25T09:43:43.376383, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Reason=Blocked by Rule: Pattern 'alert\s*\(' matched.
+[BLOCKED] Time=2025-07-25T09:43:44.439526, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Reason=Blocked by Rule: Pattern 'alert\s*\(' matched.
+[BLOCKED] Time=2025-07-25T09:43:44.611121, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Reason=Blocked by Rule: Pattern 'alert\s*\(' matched.
+[BLOCKED] Time=2025-07-25T09:43:44.779684, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Reason=Blocked by Rule: Pattern 'alert\s*\(' matched.
+[BLOCKED] Time=2025-07-25T09:43:45.339257, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Reason=Blocked by Rule: Pattern 'alert\s*\(' matched.
+[BLOCKED] Time=2025-07-25T09:43:45.700984, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Reason=Blocked by Rule: Pattern 'alert\s*\(' matched.
+[BLOCKED] Time=2025-07-25T09:43:45.868020, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Reason=Blocked by Rule: Pattern 'alert\s*\(' matched.
+[BLOCKED] Time=2025-07-25T09:43:46.077787, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Reason=Blocked by Rule: Pattern 'alert\s*\(' matched.
+[BLOCKED] Time=2025-07-25T09:44:10.132060, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Reason=Blocked by Rule: Pattern 'alert\s*\(' matched.
+[BLOCKED] Time=2025-07-25T09:44:10.961482, IP=127.0.0.1, Payload=Endpoint=/login, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:44:11.664142, IP=127.0.0.1, Payload=Endpoint=/login, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:44:12.384474, IP=127.0.0.1, Payload=Endpoint=/login, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:44:13.263570, IP=127.0.0.1, Payload=Endpoint=/login, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:44:13.994555, IP=127.0.0.1, Payload=Endpoint=/login, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:44:14.741453, IP=127.0.0.1, Payload=Endpoint=/login, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:44:15.482130, IP=127.0.0.1, Payload=Endpoint=/login, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:44:16.225768, IP=127.0.0.1, Payload=Endpoint=/login, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:44:16.960034, IP=127.0.0.1, Payload=Endpoint=/login, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:45:50.286007, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:45:51.076218, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:45:51.822766, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T09:45:52.528198, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:01:03.496308, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:01:05.330535, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:01:06.016102, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:01:06.725362, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:01:23.027384, IP=127.0.0.1, Payload=http://127.0.0.1:5000/test?input=%3CScRipT%3Ealert('ML-XSS')%3C%2FScRipT%3E, Reason=Blocked by Rule: Pattern 'alert\s*\(' matched.
+[BLOCKED] Time=2025-07-25T10:01:32.819087, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:07:58.058782, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:07:58.760597, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:14:28.266205, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:14:28.948108, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:14:29.599357, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:14:30.410457, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:14:31.190186, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:14:31.880214, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:14:32.600625, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:14:33.294324, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:14:33.438950, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:14:33.585403, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:14:33.799103, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:14:50.733726, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting
+[BLOCKED] Time=2025-07-25T10:15:02.678362, IP=127.0.0.1, Payload=Endpoint=/, Reason=Blocked due to Rate Limiting

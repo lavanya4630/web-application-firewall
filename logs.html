@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Raw WAF Logs</title>
+    <style>
+        body {
+            font-family: monospace;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        h2 {
+            color: #333;
+        }
+        pre {
+            background: #fff;
+            padding: 15px;
+            border: 1px solid #ccc;
+            overflow-x: auto;
+            white-space: pre-wrap;
+            max-height: 600px;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            color: blue;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h2>Raw WAF Logs</h2>
+
+    {% if logs %}
+        <pre>
+{% for line in logs %}
+{{ line }}
+{% endfor %}
+        </pre>
+    {% else %}
+        <p>No log entries found.</p>
+    {% endif %}
+
+    <a href="/dashboard">⬅ Back to Dashboard</a>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WAF Test Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f3;
+            text-align: center;
+            padding-top: 50px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        form {
+            display: inline-block;
+            background: #fff;
+            padding: 25px 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        input[type="text"] {
+            width: 400px;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        input[type="submit"] {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #0059b3;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #003d80;
+        }
+
+        .back-link {
+            display: block;
+            margin-top: 30px;
+            color: #0059b3;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 Test Web Application Firewall</h1>
+    <form method="get" action="/login">
+        <label for="query">Enter a request payload:</label><br><br>
+        <input type="text" id="query" name="query" placeholder="e.g., &lt;script&gt;alert(1)&lt;/script&gt;"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <a href="/" class="back-link">⬅ Back to Home</a>
+</body>
+</html>
